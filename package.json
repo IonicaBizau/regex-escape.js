@@ -1,6 +1,6 @@
 {
   "name": "regex-escape",
-  "version": "4.0.1",
+  "version": "5.0.0",
   "description": "Escapes input characters to be used in regular expressions.",
   "type": "module",
   "main": "lib/index.js",
